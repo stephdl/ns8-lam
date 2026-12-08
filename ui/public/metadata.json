@@ -1,7 +1,7 @@
 {
   "name": "Lam",
   "description": {
-    "en": "Ldap account manager"
+    "en": "LDAP Account Manager (LAM) is a web interface to manage users, groups and passwords stored in an LDAP directory"
    },
   "categories": [
     "collaboration"
