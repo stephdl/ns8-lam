@@ -110,7 +110,7 @@ account: gli account si trovano nel dominio utenti.
 
 `restore-module` ricopia le impostazioni, configura la rotta di Traefik, poi avvia LAM. La
 rotta viene configurata volutamente con Let's Encrypt disattivato: il nome host potrebbe non
-puntare ancora al nuovo nodo. Reindirizza sempre HTTP a HTTPS.
+puntare ancora al nuovo nodo.
 
 ## Aggiornamento
 

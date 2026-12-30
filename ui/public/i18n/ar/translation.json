@@ -34,7 +34,6 @@
     "hide_password": "إخفاء كلمة المرور",
     "save": "حفظ",
     "lets_encrypt": "Let's Encrypt",
-    "http_to_https": "من HTTP إلى HTTPS",
     "enabled": "مفعل",
     "disabled": "معطل",
     "instance_configuration": "تكوين {instance}",

@@ -50,7 +50,7 @@ La commande renvoie le nom de l'instance, par exemple `lam1`. Remplissez ensuite
 Paramètres, ou exécutez :
 
 ```sh
-api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "http2https": true, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
+api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
 ```
 
 Let's Encrypt exige pour `host` un nom de domaine public valide, qui pointe vers le nœud.

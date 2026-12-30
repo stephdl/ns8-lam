@@ -34,7 +34,6 @@
     "hide_password": "Passwort verbergen",
     "save": "Speichern",
     "lets_encrypt": "Let's Encrypt",
-    "http_to_https": "HTTP zu HTTPS",
     "enabled": "Aktiviert",
     "disabled": "Deaktiviert",
     "instance_configuration": "Konfigurieren {instance}",

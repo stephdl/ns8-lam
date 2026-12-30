@@ -34,7 +34,6 @@
     "hide_password": "Nascondi password",
     "save": "Salva",
     "lets_encrypt": "Let's Encrypt",
-    "http_to_https": "Da HTTP a HTTPS",
     "enabled": "Abilitato",
     "disabled": "Disabilitato",
     "instance_configuration": "Configura {instance}",

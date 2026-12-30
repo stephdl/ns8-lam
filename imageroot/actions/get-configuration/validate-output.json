@@ -6,7 +6,6 @@
   "examples": [
     {
       "host": "lam.nethserver.org",
-      "http2https": true,
       "lets_encrypt": true,
       "ldap_domain": "nethserver.org",
       "ldap_admin_users": "admin",
@@ -16,7 +15,6 @@
   "type": "object",
   "required": [
     "host",
-    "http2https",
     "lets_encrypt",
     "ldap_domain",
     "ldap_admin_users",
@@ -31,11 +29,6 @@
       "type": "boolean",
       "title": "Let's Encrypt certificate",
       "description": "Request a valid Let's Encrypt certificate."
-    },
-    "http2https": {
-      "type": "boolean",
-      "title": "HTTP to HTTPS redirection",
-      "description": "Redirect all the HTTP requests to HTTPS"
     },
     "ldap_domain": {
       "type": "string",

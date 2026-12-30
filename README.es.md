@@ -49,7 +49,7 @@ La salida del comando devuelve el nombre de la instancia, por ejemplo `lam1`. De
 página Configuración, o bien:
 
 ```sh
-api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "http2https": true, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
+api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
 ```
 
 Let's Encrypt necesita que `host` sea un nombre de dominio público válido que apunte al nodo.

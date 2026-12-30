@@ -49,9 +49,17 @@ Check if lam is installed correctly
     Set Suite Variable    ${module_id}    ${output.module_id}
 
 Check if lam can be configured
+    # http2https is ignored, but old callers still send it
     Run task    module/${module_id}/configure-module
-    ...    {"host":"${TEST_HOST}","http2https":true,"lets_encrypt":false,"ldap_domain":"${USER_DOMAIN}","ldap_admin_users":"${ADMIN_USER}"}
+    ...    {"host":"${TEST_HOST}","http2https":false,"lets_encrypt":false,"ldap_domain":"${USER_DOMAIN}","ldap_admin_users":"${ADMIN_USER}"}
     ...    decode_json=${FALSE}
+
+Check if HTTP is redirected to HTTPS
+    ${output}  ${rc} =    Execute Command
+    ...    curl -s -o /dev/null -w '\%{redirect_url}' -H 'Host: ${TEST_HOST}' http://127.0.0.1/
+    ...    return_rc=True
+    Should Be Equal As Integers    ${rc}  0
+    Should Start With    ${output}    https://${TEST_HOST}/
 
 Check if lam configuration reads back
     ${config} =    Run task    module/${module_id}/get-configuration    {}

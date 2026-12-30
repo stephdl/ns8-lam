@@ -111,7 +111,7 @@ n'y figure : les comptes se trouvent dans le domaine utilisateur.
 
 `restore-module` recopie les paramètres, définit la route Traefik, puis démarre LAM. La route
 est définie avec Let's Encrypt désactivé, volontairement : le nom d'hôte ne pointe peut-être
-pas encore vers le nouveau nœud. Elle redirige toujours HTTP vers HTTPS.
+pas encore vers le nouveau nœud.
 
 ## Mise à jour
 

@@ -8,8 +8,7 @@
       "ldap_user_users": "administrator",
       "ldap_domain": "domain.com",
       "host": "lam.nethserver.org",
-      "lets_encrypt": true,
-      "http2https": true
+      "lets_encrypt": true
     }
   ],
   "type": "object",
@@ -17,8 +16,7 @@
     "ldap_admin_users",
     "ldap_domain",
     "host",
-    "lets_encrypt",
-    "http2https"
+    "lets_encrypt"
   ],
   "properties": {
     "ldap_admin_users": {
@@ -39,7 +37,7 @@
     "http2https": {
       "type": "boolean",
       "title": "HTTP to HTTPS redirection",
-      "description": "Redirect all the HTTP requests to HTTPS"
+      "description": "Ignored: HTTP requests are always redirected to HTTPS. Still accepted for old callers."
     },
     "ldap_domain": {
       "type": "string",

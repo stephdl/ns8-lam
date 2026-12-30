@@ -24,9 +24,9 @@ Die Ausgabe des Befehls liefert den Namen der Instanz, zum Beispiel `lam1`.
 **Status** zeigt die Dienste, das Image und die Volumes, mit einer Schaltfläche zum Öffnen von
 LAM.
 
-**Einstellungen** enthält den Hostnamen, Let's Encrypt, die Umleitung von HTTP auf HTTPS, die
-Benutzerdomäne und die Liste der Benutzer, die sich bei LAM anmelden dürfen. Die Seite warnt,
-solange die Standardpasswörter von LAM verwendet werden.
+**Einstellungen** enthält den Hostnamen, Let's Encrypt, die Benutzerdomäne und die Liste der
+Benutzer, die sich bei LAM anmelden dürfen. Die Seite warnt, solange die Standardpasswörter von
+LAM verwendet werden.
 
 ## Einstellungen
 
@@ -37,7 +37,6 @@ api-cli run module/lam1/configure-module --data - <<EOF
 {
   "host": "lam.example.org",
   "lets_encrypt": true,
-  "http2https": true,
   "ldap_domain": "example.org",
   "ldap_admin_users": "administrator,john"
 }
@@ -54,7 +53,7 @@ Jedes Feld ist erforderlich.
   von Traefik verwendet werden.
 - `lets_encrypt`: ein Let's-Encrypt-Zertifikat anfordern (true/false). Benötigt einen
   öffentlichen Namen, der auf den Knoten zeigt.
-- `http2https`: HTTP auf HTTPS umleiten (true/false).
+  HTTP wird immer auf HTTPS umgeleitet.
 - `ldap_domain`: die zu verwaltende Benutzerdomäne, OpenLDAP oder Samba Active Directory.
 - `ldap_admin_users`: die Benutzer dieser Domäne, die sich bei LAM anmelden dürfen, durch
   Kommas getrennt. Die Seite Einstellungen erwartet einen Benutzer pro Zeile.
@@ -106,8 +105,7 @@ Das Backup enthält die LAM-Konfiguration: die allgemeinen Einstellungen, das Se
 die beiden Passwort-Hashes von LAM. Es enthält kein Konto: Die Konten liegen in der
 Benutzerdomäne, die ihr eigenes Backup hat.
 
-Eine Wiederherstellung bringt die Einstellungen und die LAM-Konfiguration zurück. Die Kopie
-leitet HTTP immer auf HTTPS um.
+Eine Wiederherstellung bringt die Einstellungen und die LAM-Konfiguration zurück.
 
 Ist die Benutzerdomäne zum Zeitpunkt der Wiederherstellung nicht im Cluster, startet LAM, kann
 aber kein Verzeichnis erreichen. Sobald die Domäne wieder da ist, speichern Sie die

@@ -34,7 +34,6 @@
     "hide_password": "Pasahitza ezkutatu",
     "save": "Gorde",
     "lets_encrypt": "Let's Encrypt",
-    "http_to_https": "HTTPtik HTTPSra",
     "enabled": "Gaituta",
     "disabled": "Desgaituta",
     "instance_configuration": "Konfiguratu {instance}",
