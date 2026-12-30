@@ -24,7 +24,14 @@
     "lam_webapp": "Aplicación web Lam",
     "not_configured": "No configurado",
     "open_webapp": "Abrir Lam",
-    "configure": "Configurar"
+    "configure": "Configurar",
+    "restart_application": "Reiniciar la aplicación",
+    "restart_module_warning": "¿Seguro que quiere reiniciar {name}? El servicio no estará disponible durante unos instantes.",
+    "go_to_node_details": "Ir a los detalles del nodo",
+    "all_services_running": "Todos los servicios funcionan",
+    "search_images": "Buscar imágenes",
+    "search_volumes": "Buscar volúmenes",
+    "service_failed": "Con fallos"
   },
   "settings": {
     "title": "Configuración",
@@ -62,7 +69,11 @@
     "get-configuration": "Obtener configuración",
     "configure-module": "Configurar módulo",
     "get-module-info": "Obtener información del módulo",
-    "get-name": "Obtener nombre"
+    "get-name": "Obtener nombre",
+    "restart-module": "Reiniciar el módulo",
+    "list-backup-repositories": "Listar repositorios de respaldo",
+    "list-backups": "Listar respaldos",
+    "list-installed-modules": "Listar módulos instalados"
   },
   "error": {
     "error": "Error",

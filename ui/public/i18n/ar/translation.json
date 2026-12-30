@@ -24,7 +24,14 @@
     "lam_webapp": "تطبيق ويب Lam",
     "not_configured": "غير مهيأ",
     "open_webapp": "فتح Lam",
-    "configure": "إعداد"
+    "configure": "إعداد",
+    "restart_application": "إعادة تشغيل التطبيق",
+    "restart_module_warning": "هل تريد بالتأكيد إعادة تشغيل {name}؟ ستكون الخدمة غير متاحة لفترة وجيزة أثناء إعادة التشغيل.",
+    "go_to_node_details": "الانتقال إلى تفاصيل العقدة",
+    "all_services_running": "جميع الخدمات تعمل",
+    "search_images": "البحث عن الصور",
+    "search_volumes": "البحث عن وحدات التخزين",
+    "service_failed": "فشل"
   },
   "settings": {
     "title": "الإعدادات",
@@ -62,7 +69,11 @@
     "get-configuration": "الحصول على التكوين",
     "configure-module": "تكوين الوحدة",
     "get-module-info": "الحصول على معلومات الوحدة",
-    "get-name": "الحصول على الاسم"
+    "get-name": "الحصول على الاسم",
+    "restart-module": "إعادة تشغيل الوحدة",
+    "list-backup-repositories": "قائمة مستودعات النسخ الاحتياطي",
+    "list-backups": "قائمة النسخ الاحتياطية",
+    "list-installed-modules": "قائمة الوحدات المثبتة"
   },
   "error": {
     "error": "خطأ",

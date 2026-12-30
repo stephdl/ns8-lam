@@ -1,5 +1,6 @@
 {
   "name": "Lam",
+  "upstream_name": "LAM version set automatically",
   "description": {
     "en": "LDAP Account Manager (LAM) is a web interface to manage users, groups and passwords stored in an LDAP directory",
     "fr": "LDAP Account Manager (LAM) est une interface web pour gérer les utilisateurs, les groupes et les mots de passe d'un annuaire LDAP",

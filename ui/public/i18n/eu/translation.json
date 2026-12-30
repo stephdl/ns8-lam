@@ -24,7 +24,14 @@
     "lam_webapp": "Lam web aplikazioa",
     "not_configured": "Ez dago konfiguraturik",
     "open_webapp": "Ireki Lam",
-    "configure": "Konfiguratu"
+    "configure": "Konfiguratu",
+    "restart_application": "Berrabiarazi aplikazioa",
+    "restart_module_warning": "Ziur {name} berrabiarazi nahi duzula? Zerbitzua une batez ez da erabilgarri egongo.",
+    "go_to_node_details": "Joan nodoaren xehetasunetara",
+    "all_services_running": "Zerbitzu guztiak martxan daude",
+    "search_images": "Bilatu irudiak",
+    "search_volumes": "Bilatu bolumenak",
+    "service_failed": "Huts egin du"
   },
   "settings": {
     "title": "Ezarpenak",
@@ -62,7 +69,11 @@
     "get-configuration": "Lortu konfigurazioa",
     "configure-module": "Konfiguratu modulu",
     "get-module-info": "Lortu moduluaren informazioa",
-    "get-name": "Lortu izena"
+    "get-name": "Lortu izena",
+    "restart-module": "Berrabiarazi modulua",
+    "list-backup-repositories": "Backup biltegiak zerrendatu",
+    "list-backups": "Backup-ak zerrendatu",
+    "list-installed-modules": "Instalatutako modulua zerrendatu"
   },
   "error": {
     "error": "Errorea",

@@ -32,6 +32,21 @@ reponame="lam"
 # Node.js 25+ no longer ships Corepack, install it from npm
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.37.0
+lam_image="ghcr.io/ldapaccountmanager/lam:9.8"
+
+# Print the version of an image, without a variant such as -alpine
+image_version() {
+    local tag="${1##*:}"
+    echo "${tag%%-*}"
+}
+
+# Write the upstream version in metadata.json for the About page, put the file back on exit
+metadata_backup=$(mktemp)
+cp ui/public/metadata.json "${metadata_backup}"
+trap 'cp "${metadata_backup}" ui/public/metadata.json; rm -f "${metadata_backup}"' EXIT
+jq --arg lam "$(image_version "${lam_image}")" \
+    '.upstream_name = "LAM \($lam)"' \
+    "${metadata_backup}" > ui/public/metadata.json
 
 # Create a new empty container image
 container=$(buildah from scratch)
@@ -58,7 +73,7 @@ buildah config --entrypoint=/ \
     --label="org.nethserver.tcp-ports-demand=1" \
     --label="org.nethserver.rootfull=0" \
     --label="org.nethserver.authorizations=traefik@node:routeadm cluster:accountconsumer" \
-    --label="org.nethserver.images=ghcr.io/ldapaccountmanager/lam:9.8" \
+    --label="org.nethserver.images=${lam_image}" \
     --label="org.nethserver.min-core=3.20.1" \
     "${container}"
 # Commit everything
