@@ -93,7 +93,6 @@ Añada `RUN_UI_TESTS=true` para tomar además capturas de pantalla de las págin
 
 ## Traducciones
 
-La interfaz está traducida al inglés, francés, italiano, alemán, español, portugués, portugués de
-Brasil, euskera y árabe, en `ui/public/i18n/<lang>/translation.json`. Este README y las páginas
-de `docs/` están traducidos al francés, español, italiano y alemán, en `README.<lang>.md` y
-`docs/<lang>/`.
+La interfaz está traducida al inglés, francés, italiano, alemán, español, portugués, euskera y
+árabe, en `ui/public/i18n/<lang>/translation.json`. Este README y las páginas de `docs/` están
+traducidos al francés, español, italiano y alemán, en `README.<lang>.md` y `docs/<lang>/`.
