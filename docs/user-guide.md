@@ -1,5 +1,7 @@
 # User guide
 
+**English** · [Français](fr/user-guide.md) · [Español](es/user-guide.md) · [Italiano](it/user-guide.md) · [Deutsch](de/user-guide.md)
+
 This guide is for the people who manage the accounts of the company in LAM: create users and
 groups, reset a password, disable an account. Your administrator gives you the address, like
 `https://lam.example.org/`, and adds your account to the list of LAM users.

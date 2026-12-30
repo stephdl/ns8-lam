@@ -1,5 +1,7 @@
 # ns8-lam
 
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+
 [LDAP Account Manager](https://www.ldap-account-manager.org/) (LAM) for
 [NethServer 8](https://github.com/NethServer/ns8-core). Manage the users, groups and, on Active
 Directory, the computers of an NS8 user domain from a web page.
@@ -85,7 +87,9 @@ run-ns8-tests <leader address> ghcr.io/stephdl/lam:latest
 
 Add `RUN_UI_TESTS=true` to also take screenshots of the module pages.
 
-## UI translation
+## Translations
 
-Translated with [Weblate](https://hosted.weblate.org/projects/ns8/).
-Edit only `ui/public/i18n/en/translation.json`, the other languages are managed by Weblate.
+The UI is translated into English, French, Italian, German, Spanish, Portuguese, Brazilian
+Portuguese, Basque and Arabic, in `ui/public/i18n/<lang>/translation.json`. This README and the
+pages of `docs/` are translated into French, Spanish, Italian and German, in `README.<lang>.md`
+and `docs/<lang>/`.
