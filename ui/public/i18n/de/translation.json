@@ -24,7 +24,14 @@
     "lam_webapp": "Lam-Webanwendung",
     "not_configured": "Nicht konfiguriert",
     "open_webapp": "Lam öffnen",
-    "configure": "Konfigurieren"
+    "configure": "Konfigurieren",
+    "restart_application": "Anwendung neu starten",
+    "restart_module_warning": "Möchten Sie {name} wirklich neu starten? Der Dienst ist während des Neustarts kurz nicht verfügbar.",
+    "go_to_node_details": "Zu den Knotendetails",
+    "all_services_running": "Alle Dienste laufen",
+    "search_images": "Images suchen",
+    "search_volumes": "Volumes suchen",
+    "service_failed": "Fehlgeschlagen"
   },
   "settings": {
     "title": "Einstellungen",
@@ -62,7 +69,11 @@
     "get-configuration": "Konfiguration abrufen",
     "configure-module": "Modul konfigurieren",
     "get-module-info": "Modulinformationen abrufen",
-    "get-name": "Name abrufen"
+    "get-name": "Name abrufen",
+    "restart-module": "Modul neu starten",
+    "list-backup-repositories": "Backup-Repositories auflisten",
+    "list-backups": "Backups auflisten",
+    "list-installed-modules": "Installierte Module auflisten"
   },
   "error": {
     "error": "Fehler",

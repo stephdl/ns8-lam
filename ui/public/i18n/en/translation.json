@@ -24,7 +24,14 @@
     "lam_webapp": "Lam webapp",
     "not_configured": "Not configured",
     "open_webapp": "Open Lam",
-    "configure": "Configure"
+    "configure": "Configure",
+    "restart_application": "Restart application",
+    "restart_module_warning": "Are you sure you want to restart {name}? The service will be briefly unavailable during the restart.",
+    "go_to_node_details": "Go to node details",
+    "all_services_running": "All services are running",
+    "search_images": "Search images",
+    "search_volumes": "Search volumes",
+    "service_failed": "Failed"
   },
   "settings": {
     "title": "Settings",
@@ -62,7 +69,11 @@
     "get-configuration": "Get configuration",
     "configure-module": "Configure module",
     "get-module-info": "Get module info",
-    "get-name": "Get name"
+    "get-name": "Get name",
+    "restart-module": "Restart module",
+    "list-backup-repositories": "List backup repositories",
+    "list-backups": "List backups",
+    "list-installed-modules": "List installed modules"
   },
   "error": {
     "error": "Error",
