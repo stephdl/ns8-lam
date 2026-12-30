@@ -1,5 +1,7 @@
 # Architecture
 
+**English** · [Français](fr/architecture.md) · [Español](es/architecture.md) · [Italiano](it/architecture.md) · [Deutsch](de/architecture.md)
+
 How ns8-lam works inside. For the daily use of the module, see the
 [admin guide](admin-guide.md).
 
@@ -104,9 +106,9 @@ flowchart LR
 The backup holds the volumes `config` and `etc` and `state/lam-config`. No account is in it: they
 live in the user domain.
 
-`restore-module` copies the settings back, sets the Traefik route, then starts LAM. The route is
-set with Let's Encrypt and the HTTP to HTTPS redirect off, on purpose: the host name may not
-point to the new node yet.
+`restore-module` copies the settings back, sets the Traefik route, then starts LAM. The route
+is set with Let's Encrypt off, on purpose: the host name may not point to the new node yet. It
+always redirects HTTP to HTTPS.
 
 ## Update
 
