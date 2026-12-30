@@ -27,12 +27,13 @@ response = agent.tasks.run(
         'host': os.environ["TRAEFIK_HOST"],
         # Off in a copy: the DNS may still point to the other node
         'lets_encrypt': False,
-        'http2https': os.environ["TRAEFIK_HTTP2HTTPS"] == True
+        'http2https': True
     },
 )
 
 # Check if traefik configuration has been successfull
 agent.assert_exp(response['exit_code'] == 0)
 
-# The Settings page reads this value
+# The Settings page reads these values
 agent.set_env("TRAEFIK_LETS_ENCRYPT", False)
+agent.set_env("TRAEFIK_HTTP2HTTPS", True)

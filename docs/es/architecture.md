@@ -109,9 +109,9 @@ flowchart LR
 La copia contiene los volúmenes `config` y `etc` y `state/lam-config`. No hay ninguna cuenta en
 ella: las cuentas están en el dominio de usuarios.
 
-`restore-module` copia los ajustes de vuelta, define la ruta de Traefik y después arranca LAM. La
-ruta se define a propósito con Let's Encrypt y la redirección de HTTP a HTTPS desactivados: el
-nombre de host puede no apuntar todavía al nodo nuevo.
+`restore-module` copia los ajustes de vuelta, define la ruta de Traefik y después arranca LAM.
+La ruta se define a propósito con Let's Encrypt desactivado: el nombre de host puede no apuntar
+todavía al nodo nuevo. Siempre redirige HTTP a HTTPS.
 
 ## Actualización
 

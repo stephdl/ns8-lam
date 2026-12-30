@@ -102,9 +102,8 @@ The backup holds the LAM configuration: the general settings, the server profile
 LAM password hashes. It holds no account: the accounts live in the user domain, which has its own
 backup.
 
-A restore gives back the settings and the LAM configuration. It turns off Let's Encrypt and the
-HTTP to HTTPS redirect, since the host name may not point to the new node yet. Turn them on again
-in Settings once it does.
+A restore gives back the settings and the LAM configuration. The copy always redirects HTTP to
+HTTPS.
 
 If the user domain is not in the cluster at restore time, LAM starts but cannot reach any
 directory. Once the domain is back, save the settings again.

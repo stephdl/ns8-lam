@@ -104,9 +104,8 @@ La copia de seguridad contiene la configuración de LAM: los ajustes generales, 
 servidor y los hashes de las dos contraseñas de LAM. No contiene ninguna cuenta: las cuentas están
 en el dominio de usuarios, que tiene su propia copia de seguridad.
 
-Una restauración recupera los ajustes y la configuración de LAM. Desactiva Let's Encrypt y la
-redirección de HTTP a HTTPS, ya que el nombre de host puede no apuntar todavía al nodo nuevo.
-Vuelva a activarlos en Configuración cuando apunte a él.
+Una restauración recupera los ajustes y la configuración de LAM. La copia siempre redirige HTTP
+a HTTPS.
 
 Si el dominio de usuarios no está en el clúster en el momento de la restauración, LAM arranca pero
 no puede alcanzar ningún directorio. Cuando el dominio vuelva, guarde de nuevo los ajustes.

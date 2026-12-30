@@ -107,9 +107,8 @@ La sauvegarde contient la configuration de LAM : les paramètres généraux, le 
 et les deux empreintes de mot de passe de LAM. Elle ne contient aucun compte : les comptes se
 trouvent dans le domaine utilisateur, qui a sa propre sauvegarde.
 
-Une restauration rend les paramètres et la configuration de LAM. Elle désactive Let's Encrypt et
-la redirection de HTTP vers HTTPS, puisque le nom d'hôte ne pointe peut-être pas encore vers le
-nouveau nœud. Réactivez-les dans les Paramètres une fois que c'est le cas.
+Une restauration rend les paramètres et la configuration de LAM. La copie redirige toujours
+HTTP vers HTTPS.
 
 Si le domaine utilisateur n'est pas dans le cluster au moment de la restauration, LAM démarre
 mais ne peut joindre aucun annuaire. Une fois le domaine de retour, enregistrez à nouveau les

@@ -106,10 +106,8 @@ Das Backup enthält die LAM-Konfiguration: die allgemeinen Einstellungen, das Se
 die beiden Passwort-Hashes von LAM. Es enthält kein Konto: Die Konten liegen in der
 Benutzerdomäne, die ihr eigenes Backup hat.
 
-Eine Wiederherstellung bringt die Einstellungen und die LAM-Konfiguration zurück. Sie schaltet
-Let's Encrypt und die Umleitung von HTTP auf HTTPS aus, da der Hostname möglicherweise noch
-nicht auf den neuen Knoten zeigt. Schalten Sie beide in den Einstellungen wieder ein, sobald
-er das tut.
+Eine Wiederherstellung bringt die Einstellungen und die LAM-Konfiguration zurück. Die Kopie
+leitet HTTP immer auf HTTPS um.
 
 Ist die Benutzerdomäne zum Zeitpunkt der Wiederherstellung nicht im Cluster, startet LAM, kann
 aber kein Verzeichnis erreichen. Sobald die Domäne wieder da ist, speichern Sie die

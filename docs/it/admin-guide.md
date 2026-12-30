@@ -105,9 +105,8 @@ Il backup contiene la configurazione di LAM: le impostazioni generali, il profil
 gli hash delle due password di LAM. Non contiene alcun account: gli account si trovano nel
 dominio utenti, che ha un proprio backup.
 
-Un ripristino restituisce le impostazioni e la configurazione di LAM. Disattiva Let's Encrypt e
-il reindirizzamento da HTTP a HTTPS, perché il nome host potrebbe non puntare ancora al nuovo
-nodo. Riattivarli in Impostazioni quando il nome punta al nuovo nodo.
+Un ripristino restituisce le impostazioni e la configurazione di LAM. La copia reindirizza
+sempre HTTP a HTTPS.
 
 Se al momento del ripristino il dominio utenti non è presente nel cluster, LAM si avvia ma non
 può raggiungere alcuna directory. Quando il dominio è di nuovo disponibile, salvare di nuovo le

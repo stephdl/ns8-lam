@@ -108,9 +108,9 @@ flowchart LR
 Il backup contiene i volumi `config` ed `etc` e `state/lam-config`. Non contiene alcun
 account: gli account si trovano nel dominio utenti.
 
-`restore-module` ricopia le impostazioni, configura la rotta di Traefik, poi avvia LAM. La rotta
-viene configurata volutamente con Let's Encrypt e il reindirizzamento da HTTP a HTTPS
-disattivati: il nome host potrebbe non puntare ancora al nuovo nodo.
+`restore-module` ricopia le impostazioni, configura la rotta di Traefik, poi avvia LAM. La
+rotta viene configurata volutamente con Let's Encrypt disattivato: il nome host potrebbe non
+puntare ancora al nuovo nodo. Reindirizza sempre HTTP a HTTPS.
 
 ## Aggiornamento
 

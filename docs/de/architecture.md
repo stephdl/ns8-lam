@@ -109,9 +109,8 @@ Das Backup enthält die Volumes `config` und `etc` und `state/lam-config`. Kein 
 Die Konten liegen in der Benutzerdomäne.
 
 `restore-module` kopiert die Einstellungen zurück, setzt die Traefik-Route und startet dann
-LAM. Die Route wird absichtlich mit ausgeschaltetem Let's Encrypt und ausgeschalteter
-Umleitung von HTTP auf HTTPS gesetzt: Der Hostname zeigt möglicherweise noch nicht auf den
-neuen Knoten.
+LAM. Die Route wird absichtlich mit ausgeschaltetem Let's Encrypt gesetzt: Der Hostname zeigt
+möglicherweise noch nicht auf den neuen Knoten. Sie leitet HTTP immer auf HTTPS um.
 
 ## Update
 
