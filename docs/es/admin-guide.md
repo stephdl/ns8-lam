@@ -23,9 +23,9 @@ La salida del comando devuelve el nombre de la instancia, por ejemplo `lam1`.
 
 **Estado** muestra los servicios, la imagen y los volúmenes, con un botón para abrir LAM.
 
-**Configuración** contiene el nombre de host, Let's Encrypt, la redirección de HTTP a HTTPS, el
-dominio de usuarios y la lista de usuarios autorizados a iniciar sesión en LAM. Avisa mientras las
-contraseñas predeterminadas de LAM estén en uso.
+**Configuración** contiene el nombre de host, Let's Encrypt, el dominio de usuarios y la lista
+de usuarios autorizados a iniciar sesión en LAM. Avisa mientras las contraseñas predeterminadas
+de LAM estén en uso.
 
 ## Configuración
 
@@ -36,7 +36,6 @@ api-cli run module/lam1/configure-module --data - <<EOF
 {
   "host": "lam.example.org",
   "lets_encrypt": true,
-  "http2https": true,
   "ldap_domain": "example.org",
   "ldap_admin_users": "administrator,john"
 }
@@ -52,7 +51,7 @@ Todos los campos son obligatorios.
   Traefik.
 - `lets_encrypt`: solicitar un certificado Let's Encrypt (true/false). Necesita un nombre público
   que apunte al nodo.
-- `http2https`: redirigir HTTP a HTTPS (true/false).
+  HTTP siempre se redirige a HTTPS.
 - `ldap_domain`: el dominio de usuarios que se gestiona, OpenLDAP o Samba Active Directory.
 - `ldap_admin_users`: los usuarios de ese dominio autorizados a iniciar sesión en LAM, separados
   por comas. La página Configuración admite un usuario por línea.
@@ -104,8 +103,7 @@ La copia de seguridad contiene la configuración de LAM: los ajustes generales, 
 servidor y los hashes de las dos contraseñas de LAM. No contiene ninguna cuenta: las cuentas están
 en el dominio de usuarios, que tiene su propia copia de seguridad.
 
-Una restauración recupera los ajustes y la configuración de LAM. La copia siempre redirige HTTP
-a HTTPS.
+Una restauración recupera los ajustes y la configuración de LAM.
 
 Si el dominio de usuarios no está en el clúster en el momento de la restauración, LAM arranca pero
 no puede alcanzar ningún directorio. Cuando el dominio vuelva, guarde de nuevo los ajustes.

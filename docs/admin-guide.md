@@ -23,9 +23,8 @@ The output of the command returns the instance name, for example `lam1`.
 
 **Status** shows the services, the image and the volumes, with a button to open LAM.
 
-**Settings** holds the host name, Let's Encrypt, the HTTP to HTTPS redirect, the user domain and
-the list of the users allowed to log in to LAM. It warns while the default LAM passwords are in
-use.
+**Settings** holds the host name, Let's Encrypt, the user domain and the list of the users
+allowed to log in to LAM. It warns while the default LAM passwords are in use.
 
 ## Settings
 
@@ -36,7 +35,6 @@ api-cli run module/lam1/configure-module --data - <<EOF
 {
   "host": "lam.example.org",
   "lets_encrypt": true,
-  "http2https": true,
   "ldap_domain": "example.org",
   "ldap_admin_users": "administrator,john"
 }
@@ -52,7 +50,7 @@ Every field is required.
   Traefik.
 - `lets_encrypt`: request a Let's Encrypt certificate (true/false). Needs a public name pointing
   to the node.
-- `http2https`: redirect HTTP to HTTPS (true/false).
+  HTTP is always redirected to HTTPS.
 - `ldap_domain`: the user domain to manage, OpenLDAP or Samba Active Directory.
 - `ldap_admin_users`: the users of that domain allowed to log in to LAM, separated by commas.
   The Settings page takes one user per line.
@@ -102,8 +100,7 @@ The backup holds the LAM configuration: the general settings, the server profile
 LAM password hashes. It holds no account: the accounts live in the user domain, which has its own
 backup.
 
-A restore gives back the settings and the LAM configuration. The copy always redirects HTTP to
-HTTPS.
+A restore gives back the settings and the LAM configuration.
 
 If the user domain is not in the cluster at restore time, LAM starts but cannot reach any
 directory. Once the domain is back, save the settings again.

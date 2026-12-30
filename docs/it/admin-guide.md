@@ -23,9 +23,9 @@ L'output del comando restituisce il nome dell'istanza, per esempio `lam1`.
 
 **Stato** mostra i servizi, l'immagine e i volumi, con un pulsante per aprire LAM.
 
-**Impostazioni** contiene il nome host, Let's Encrypt, il reindirizzamento da HTTP a HTTPS, il
-dominio utenti e l'elenco degli utenti autorizzati ad accedere a LAM. Mostra un avviso finché
-sono in uso le password predefinite di LAM.
+**Impostazioni** contiene il nome host, Let's Encrypt, il dominio utenti e l'elenco degli
+utenti autorizzati ad accedere a LAM. Mostra un avviso finché sono in uso le password
+predefinite di LAM.
 
 ## Impostazioni
 
@@ -36,7 +36,6 @@ api-cli run module/lam1/configure-module --data - <<EOF
 {
   "host": "lam.example.org",
   "lets_encrypt": true,
-  "http2https": true,
   "ldap_domain": "example.org",
   "ldap_admin_users": "administrator,john"
 }
@@ -52,7 +51,7 @@ Tutti i campi sono obbligatori.
   Traefik.
 - `lets_encrypt`: richiede un certificato Let's Encrypt (true/false). Serve un nome pubblico che
   punti al nodo.
-- `http2https`: reindirizza HTTP verso HTTPS (true/false).
+  HTTP viene sempre reindirizzato a HTTPS.
 - `ldap_domain`: il dominio utenti da gestire, OpenLDAP o Samba Active Directory.
 - `ldap_admin_users`: gli utenti di quel dominio autorizzati ad accedere a LAM, separati da
   virgole. La pagina Impostazioni richiede un utente per riga.
@@ -105,8 +104,7 @@ Il backup contiene la configurazione di LAM: le impostazioni generali, il profil
 gli hash delle due password di LAM. Non contiene alcun account: gli account si trovano nel
 dominio utenti, che ha un proprio backup.
 
-Un ripristino restituisce le impostazioni e la configurazione di LAM. La copia reindirizza
-sempre HTTP a HTTPS.
+Un ripristino restituisce le impostazioni e la configurazione di LAM.
 
 Se al momento del ripristino il dominio utenti non è presente nel cluster, LAM si avvia ma non
 può raggiungere alcuna directory. Quando il dominio è di nuovo disponibile, salvare di nuovo le

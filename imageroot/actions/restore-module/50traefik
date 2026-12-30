@@ -34,6 +34,5 @@ response = agent.tasks.run(
 # Check if traefik configuration has been successfull
 agent.assert_exp(response['exit_code'] == 0)
 
-# The Settings page reads these values
+# The Settings page reads this value
 agent.set_env("TRAEFIK_LETS_ENCRYPT", False)
-agent.set_env("TRAEFIK_HTTP2HTTPS", True)

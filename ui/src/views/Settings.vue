@@ -98,20 +98,6 @@
                 $t("settings.enabled")
               }}</template>
             </cv-toggle>
-            <cv-toggle
-              value="httpToHttps"
-              :label="$t('settings.http_to_https')"
-              v-model="isHttpToHttpsEnabled"
-              :disabled="loading.getConfiguration || loading.configureModule"
-              class="mg-bottom"
-            >
-              <template slot="text-left">{{
-                $t("settings.disabled")
-              }}</template>
-              <template slot="text-right">{{
-                $t("settings.enabled")
-              }}</template>
-            </cv-toggle>
             <div v-if="error.configureModule" class="bx--row">
               <div class="bx--col">
                 <NsInlineNotification
@@ -164,7 +150,6 @@ export default {
       ldap_domain_list: [],
       ldap_admin_users: "",
       isLetsEncryptEnabled: false,
-      isHttpToHttpsEnabled: false,
       loading: {
         getConfiguration: false,
         configureModule: false,
@@ -174,7 +159,6 @@ export default {
         configureModule: "",
         host: "",
         lets_encrypt: "",
-        http2https: "",
         ldap_domain: "",
         ldap_admin_users: "",
       },
@@ -247,7 +231,6 @@ export default {
       this.host = config.host;
       this.ldap_admin_users = config.ldap_admin_users.split(",").join("\n");
       this.isLetsEncryptEnabled = config.lets_encrypt;
-      this.isHttpToHttpsEnabled = config.http2https;
       this.is_default_password = config.is_default_password;
       // force to reload value after dom update
       this.$nextTick(() => {
@@ -367,7 +350,6 @@ export default {
           data: {
             host: this.host,
             lets_encrypt: this.isLetsEncryptEnabled,
-            http2https: this.isHttpToHttpsEnabled,
             ldap_domain: this.ldap_domain == "-" ? "" : this.ldap_domain,
             ldap_admin_users: this.ldap_admin_users
               .split("\n")

@@ -49,7 +49,7 @@ Die Ausgabe des Befehls liefert den Namen der Instanz, zum Beispiel `lam1`. Fül
 die Seite Einstellungen aus, oder:
 
 ```sh
-api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "http2https": true, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
+api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
 ```
 
 Let's Encrypt benötigt für `host` einen gültigen öffentlichen Domainnamen, der auf den Knoten

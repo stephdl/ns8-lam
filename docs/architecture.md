@@ -107,8 +107,7 @@ The backup holds the volumes `config` and `etc` and `state/lam-config`. No accou
 live in the user domain.
 
 `restore-module` copies the settings back, sets the Traefik route, then starts LAM. The route
-is set with Let's Encrypt off, on purpose: the host name may not point to the new node yet. It
-always redirects HTTP to HTTPS.
+is set with Let's Encrypt off, on purpose: the host name may not point to the new node yet.
 
 ## Update
 

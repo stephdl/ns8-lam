@@ -47,7 +47,7 @@ The output of the command returns the instance name, for example `lam1`. Then fi
 Settings page, or:
 
 ```sh
-api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "http2https": true, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
+api-cli run module/lam1/configure-module --data '{"host": "lam.example.org", "lets_encrypt": false, "ldap_domain": "example.org", "ldap_admin_users": "administrator"}'
 ```
 
 Let's Encrypt needs a valid public domain name for `host`, pointing to the node.

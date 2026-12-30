@@ -23,9 +23,9 @@ La commande renvoie le nom de l'instance, par exemple `lam1`.
 
 **Statut** affiche les services, l'image et les volumes, avec un bouton pour ouvrir LAM.
 
-**Paramètres** contient le nom d'hôte, Let's Encrypt, la redirection de HTTP vers HTTPS, le
-domaine utilisateur et la liste des utilisateurs autorisés à se connecter à LAM. La page affiche
-un avertissement tant que les mots de passe LAM par défaut sont utilisés.
+**Paramètres** contient le nom d'hôte, Let's Encrypt, le domaine utilisateur et la liste des
+utilisateurs autorisés à se connecter à LAM. La page affiche un avertissement tant que les mots
+de passe LAM par défaut sont utilisés.
 
 ## Paramètres
 
@@ -36,7 +36,6 @@ api-cli run module/lam1/configure-module --data - <<EOF
 {
   "host": "lam.example.org",
   "lets_encrypt": true,
-  "http2https": true,
   "ldap_domain": "example.org",
   "ldap_admin_users": "administrator,john"
 }
@@ -53,7 +52,7 @@ Tous les champs sont obligatoires.
   route de Traefik.
 - `lets_encrypt` : demander un certificat Let's Encrypt (true/false). Nécessite un nom public
   qui pointe vers le nœud.
-- `http2https` : rediriger HTTP vers HTTPS (true/false).
+  HTTP est toujours redirigé vers HTTPS.
 - `ldap_domain` : le domaine utilisateur à gérer, OpenLDAP ou Samba Active Directory.
 - `ldap_admin_users` : les utilisateurs de ce domaine autorisés à se connecter à LAM, séparés
   par des virgules. La page Paramètres attend un utilisateur par ligne.
@@ -107,8 +106,7 @@ La sauvegarde contient la configuration de LAM : les paramètres généraux, le 
 et les deux empreintes de mot de passe de LAM. Elle ne contient aucun compte : les comptes se
 trouvent dans le domaine utilisateur, qui a sa propre sauvegarde.
 
-Une restauration rend les paramètres et la configuration de LAM. La copie redirige toujours
-HTTP vers HTTPS.
+Une restauration rend les paramètres et la configuration de LAM.
 
 Si le domaine utilisateur n'est pas dans le cluster au moment de la restauration, LAM démarre
 mais ne peut joindre aucun annuaire. Une fois le domaine de retour, enregistrez à nouveau les

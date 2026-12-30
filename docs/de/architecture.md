@@ -110,7 +110,7 @@ Die Konten liegen in der Benutzerdomäne.
 
 `restore-module` kopiert die Einstellungen zurück, setzt die Traefik-Route und startet dann
 LAM. Die Route wird absichtlich mit ausgeschaltetem Let's Encrypt gesetzt: Der Hostname zeigt
-möglicherweise noch nicht auf den neuen Knoten. Sie leitet HTTP immer auf HTTPS um.
+möglicherweise noch nicht auf den neuen Knoten.
 
 ## Update
 
