@@ -111,6 +111,10 @@ Vuelva a activarlos en Configuración cuando apunte a él.
 Si el dominio de usuarios no está en el clúster en el momento de la restauración, LAM arranca pero
 no puede alcanzar ningún directorio. Cuando el dominio vuelva, guarde de nuevo los ajustes.
 
+Una restauración, una clonación y un traslado desactivan Let's Encrypt, porque el DNS puede
+seguir apuntando al nodo antiguo. Actívelo de nuevo en Configuración cuando el nombre de host
+apunte al nuevo.
+
 ## Actualización
 
 Una actualización reinicia LAM con la imagen nueva. La configuración de LAM y las dos contraseñas

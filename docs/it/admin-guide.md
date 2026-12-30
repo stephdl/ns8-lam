@@ -113,6 +113,10 @@ Se al momento del ripristino il dominio utenti non è presente nel cluster, LAM 
 può raggiungere alcuna directory. Quando il dominio è di nuovo disponibile, salvare di nuovo le
 impostazioni.
 
+Un ripristino, una clonazione e uno spostamento disattivano Let's Encrypt, perché il DNS
+potrebbe puntare ancora al vecchio nodo. Riattivarlo nelle Impostazioni quando il nome host
+punta a quello nuovo.
+
 ## Aggiornamento
 
 Un aggiornamento riavvia LAM con la nuova immagine. La configurazione di LAM e le due password

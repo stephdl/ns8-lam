@@ -115,6 +115,10 @@ Ist die Benutzerdomäne zum Zeitpunkt der Wiederherstellung nicht im Cluster, st
 aber kein Verzeichnis erreichen. Sobald die Domäne wieder da ist, speichern Sie die
 Einstellungen erneut.
 
+Eine Wiederherstellung, ein Klon und eine Verschiebung deaktivieren Let's Encrypt, weil das DNS
+möglicherweise noch auf den alten Knoten zeigt. Aktivieren Sie es in den Einstellungen wieder,
+wenn der Hostname auf den neuen Knoten zeigt.
+
 ## Update
 
 Ein Update startet LAM mit dem neuen Image neu. Die LAM-Konfiguration und die beiden

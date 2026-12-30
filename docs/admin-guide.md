@@ -109,6 +109,9 @@ in Settings once it does.
 If the user domain is not in the cluster at restore time, LAM starts but cannot reach any
 directory. Once the domain is back, save the settings again.
 
+A restore, a clone and a move turn Let's Encrypt off, because the DNS may still point to the
+old node. Turn it on again in Settings when the host name points to the new one.
+
 ## Update
 
 An update restarts LAM on the new image. The LAM configuration and the two passwords stay.

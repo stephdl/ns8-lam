@@ -115,6 +115,10 @@ Si le domaine utilisateur n'est pas dans le cluster au moment de la restauration
 mais ne peut joindre aucun annuaire. Une fois le domaine de retour, enregistrez à nouveau les
 paramètres.
 
+Une restauration, un clonage et un déplacement désactivent Let's Encrypt, parce que le DNS peut
+encore pointer vers l'ancien nœud. Réactivez-le dans les Paramètres quand le nom d'hôte pointe
+vers le nouveau.
+
 ## Mise à jour
 
 Une mise à jour redémarre LAM avec la nouvelle image. La configuration de LAM et les deux mots
